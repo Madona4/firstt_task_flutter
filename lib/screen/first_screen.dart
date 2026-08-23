@@ -1,5 +1,6 @@
 import 'package:firstt_task/constants/app_colors.dart';
 import 'package:firstt_task/constants/app_strings.dart';
+import 'package:firstt_task/widgets/custom_card_divider.dart';
 import 'package:firstt_task/widgets/custom_card_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -20,25 +21,23 @@ class FirstScreen extends StatelessWidget {
             Container(
               width: 120,
               height: 120,
-              padding: const EdgeInsets.all(4),
+              padding:const EdgeInsets.all(4),
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
                   color: AppColors.avatarColor,
                   width: 3,
                 ),
-              ),
 
-              child: Container(
-                decoration: const BoxDecoration(
-                  shape: BoxShape.circle,
+
                   image: DecorationImage(
                     image: NetworkImage(AppStrings.imageLink),
                     fit: BoxFit.cover,
                   ),
                 ),
               ),
-            ),
+
+
             SizedBox(height: 20),
             Text(
               AppStrings.name,
@@ -57,15 +56,10 @@ class FirstScreen extends StatelessWidget {
             SizedBox(height: 10),
                Row(
                 children: [
-                  Expanded(child:
-                  Divider(
-                    color: Colors.white,
-                    thickness: 1,
-                    indent: 10,
-                    endIndent: 10,
+                 Expanded(child: CustomCardDivider(),
+                 ),
 
-                  ),
-                  ),
+
                   SizedBox(width:1 ),
                   Icon(
                     Icons.work,
@@ -74,13 +68,7 @@ class FirstScreen extends StatelessWidget {
                   ),
                   SizedBox(width: 1),
                   Expanded(child:
-                  Divider(
-                    color: Colors.white,
-                    thickness: 1,
-                    indent: 10,
-                    endIndent: 10,
-
-                  ),
+                  CustomCardDivider(),
                   ),
 
                 ],
@@ -115,4 +103,7 @@ class FirstScreen extends StatelessWidget {
     );
   }
 }
+
+
+
 
