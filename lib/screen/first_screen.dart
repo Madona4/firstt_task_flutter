@@ -21,22 +21,20 @@ class FirstScreen extends StatelessWidget {
             Container(
               width: 120,
               height: 120,
-              padding:const EdgeInsets.all(4),
+              padding:EdgeInsets.all(4),
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
                   color: AppColors.avatarColor,
                   width: 3,
                 ),
-
-
-                  image: DecorationImage(
-                    image: NetworkImage(AppStrings.imageLink),
-                    fit: BoxFit.cover,
-                  ),
-                ),
               ),
+                  child: ClipOval(
+                    child: Image.network(AppStrings.imageLink,height: 100,width: 100,fit: BoxFit.cover,),
 
+                  ),
+
+                  ),
 
             SizedBox(height: 20),
             Text(
